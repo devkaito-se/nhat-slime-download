@@ -21,7 +21,7 @@
 
 Cả hai bản đều có âm thanh và hiệu ứng về đích. Âm thanh trên iPhone còn tùy ứng dụng mở HTML.
 
-## Nhật 3.1
+## Nhật 3.1.1
 
 - **500 màn thường** giữ luật lăn và 200 màn đầu, thêm 300 mê cung mới. Kết quả hiện số bước còn lại trong đường đi sau hoàn tác và số bước tối ưu.
 - **Thưởng theo kỷ lục từng màn**. Lần đầu thắng được 5 xu, dưới 120% số bước tối ưu được 15 xu, đúng tối ưu được 30 xu. Chỉ nhận mốc cao nhất và phần chênh khi cải thiện. Huy hiệu vàng vẫn dành cho lượt vét hết xu rồi về đích.
@@ -32,6 +32,8 @@ Cả hai bản đều có âm thanh và hiệu ứng về đích. Âm thanh trê
 
 ## Chơi thế nào?
 
+> **Chỉ khi Nhật đứng TRÒN trên đích đỏ mới thắng. Nằm dẹt đè lên đích chưa tính!**
+
 Lần đầu bấm Chơi, tập lăn trong ba bước. Bấm số màn → Cách chơi để tập lại. Thắng màn hiện tại để mở màn tiếp theo.
 
 Vuốt hoặc dùng phím mũi tên để lăn slime. Khi đứng tròn, slime lăn ra hai ô. Khi nằm dẹt, lăn dọc thân để đứng lên hoặc lăn ngang thân để giữ nguyên dáng. Đứng tròn trên đích đỏ để thắng.
@@ -41,6 +43,7 @@ Vuốt hoặc dùng phím mũi tên để lăn slime. Khi đứng tròn, slime l
 - Tiến trình lưu riêng theo thiết bị và ứng dụng nếu bộ nhớ cục bộ được bật.
 
 [Gửi góp ý hoặc báo lỗi](https://github.com/devkaito-se/nhat-slime-download/issues/new)
+
 
 
 
