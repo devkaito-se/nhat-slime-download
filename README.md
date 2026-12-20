@@ -21,11 +21,11 @@
 
 Cả hai bản đều có âm thanh và hiệu ứng về đích. Âm thanh trên iPhone còn tùy ứng dụng mở HTML.
 
-## Nhật Tròn 5.1
+## Nhật Tròn 5.2
 
-- 37/92 món trong shop dưới 500 xu. Nhặt 💡 để nhận một lượt gợi ý hoặc ⚡ để dùng miễn phí một năng lực đã chọn. Vẫn được cộng 1 xu. Mỗi màn có thưởng chỉ nhận một lần, dùng sau khi xác nhận. Lượt chưa dùng được lưu để dành cho màn thường khác.
+- 68/170 món trong shop dưới 500 xu. Nhặt 💡 để nhận một lượt gợi ý hoặc ⚡ để dùng miễn phí một năng lực đã chọn. Vẫn được cộng 1 xu. Mỗi màn có thưởng chỉ nhận một lần, dùng sau khi xác nhận. Lượt chưa dùng được lưu để dành cho màn thường khác.
 
-- **Shop → ✨ Hiệu ứng** để đổi khối, màu, mặt, phụ kiện, vệt đuôi, va chạm, về đích và tiếng. Có tùy chọn giảm hiệu ứng. Chạm lần hai để xác nhận mua.
+- **Shop → ✨ Hiệu ứng** để đổi khối, màu, mặt, phụ kiện, vệt đuôi, va chạm, về đích và tiếng. Có tùy chọn giảm hiệu ứng. Vuốt ngang qua 13 mục hoặc dùng mũi tên. Chọn món để xem trước rồi bấm Mua và dùng. Khối mặc định không hiện mặt.
 - **Chuỗi xu** tăng khi nhặt tiếp trong 1,9 giây. Số lần nhặt liên tiếp không nhân số tiền.
 
 - **⚡ Năng lực** · Chọn tối đa 2 trong 10 món. Chốt bộ sau lần dùng đầu tiên. Mỗi món chỉ dùng một lần mỗi lượt, trừ xu sau khi xác nhận. IQ 3000 (80), Để lại di sản (120), Đánh rắm phản lực (150), Hút như đỉa (180), Đông lạnh (200), Nhão như bún (220), Hồn lìa khỏi xác (250), Đảo đời (300), Phá khối (350), Dịch chuyển (500). Chỉ áp dụng trong lượt hiện tại. Vẫn mở màn tiếp theo, không tính kỷ lục hay thưởng bước. Không dùng trong Hardcore.
@@ -50,6 +50,7 @@ Vuốt hoặc dùng phím mũi tên để lăn slime. Khi đứng tròn, slime l
 - Tiến trình lưu riêng theo thiết bị và ứng dụng nếu bộ nhớ cục bộ được bật.
 
 [Gửi góp ý hoặc báo lỗi](https://github.com/devkaito-se/nhat-slime-download/issues/new)
+
 
 
 
