@@ -4,7 +4,7 @@
 
 # Nhật Tròn · Slime giải đố
 
-**10.000 màn offline · Không cần tài khoản · Không quảng cáo**
+**50.000 màn offline · Không cần tài khoản · Không quảng cáo**
 
 [![TẢI APK ANDROID](https://img.shields.io/badge/Android-TAI_APK-16754b?style=for-the-badge&logo=android&logoColor=white)](https://github.com/devkaito-se/nhat-slime-download/releases/latest/download/Nhat-Android.apk)
 [![TẢI HTML](https://img.shields.io/badge/PC_%26_Mobile-TAI_HTML-2455b8?style=for-the-badge)](https://github.com/devkaito-se/nhat-slime-download/releases/latest/download/Nhat-Offline.html)
@@ -21,7 +21,7 @@
 
 Cả hai bản đều có âm thanh và hiệu ứng về đích. Âm thanh trên iPhone còn tùy ứng dụng mở HTML.
 
-## Nhật Tròn 5.2
+## Nhật Tròn 6.0
 
 - 68/170 món trong shop dưới 500 xu. Nhặt 💡 để nhận một lượt gợi ý hoặc ⚡ để dùng miễn phí một năng lực đã chọn. Vẫn được cộng 1 xu. Mỗi màn có thưởng chỉ nhận một lần, dùng sau khi xác nhận. Lượt chưa dùng được lưu để dành cho màn thường khác.
 
@@ -30,10 +30,10 @@ Cả hai bản đều có âm thanh và hiệu ứng về đích. Âm thanh trê
 
 - **⚡ Năng lực** · Chọn tối đa 2 trong 10 món. Chốt bộ sau lần dùng đầu tiên. Mỗi món chỉ dùng một lần mỗi lượt, trừ xu sau khi xác nhận. IQ 3000 (80), Để lại di sản (120), Đánh rắm phản lực (150), Hút như đỉa (180), Đông lạnh (200), Nhão như bún (220), Hồn lìa khỏi xác (250), Đảo đời (300), Phá khối (350), Dịch chuyển (500). Chỉ áp dụng trong lượt hiện tại. Vẫn mở màn tiếp theo, không tính kỷ lục hay thưởng bước. Không dùng trong Hardcore.
 
-- **7.000 màn thường** giữ luật lăn và 1.000 màn đầu, thêm 6.000 mê cung mới. Kết quả hiện số bước còn lại trong đường đi sau hoàn tác và số bước tối ưu.
+- **35.000 màn thường** giữ luật lăn và 7.000 màn đầu, thêm 28.000 mê cung mới. Kết quả hiện số bước còn lại trong đường đi sau hoàn tác và số bước tối ưu.
 - **Thưởng theo kỷ lục từng màn**. Lần đầu thắng được 5 xu, dưới 120% số bước tối ưu được 15 xu, đúng tối ưu được 30 xu. Chỉ nhận mốc cao nhất và phần chênh khi cải thiện. Huy hiệu vàng vẫn dành cho lượt vét hết xu rồi về đích.
 - **🏆 Skin** có 7 bộ trang phục thành tích. Chạm bộ đã mở để mặc. 
-- **Hardcore** mở sau 30 màn. Gồm 2.000 Hardcore và 800 Troll cho dư hai bước, 199 Ác mộng và 1 Huyền thoại bắt buộc tối ưu. Không dùng kỹ năng, hoàn tác hoặc gợi ý. Hết bước phải chơi lại chuỗi. Rời chuỗi sẽ trở về tiến trình thường.
+- **Hardcore** mở sau 30 màn. Gồm 10.000 Hardcore và 4.000 Troll cho dư hai bước, 999 Ác mộng và 1 Huyền thoại bắt buộc tối ưu. Không dùng kỹ năng, hoàn tác hoặc gợi ý. Hết bước phải chơi lại chuỗi. Rời chuỗi sẽ trở về tiến trình thường.
 - **Chia sẻ** sau khi thắng để tạo ảnh kết quả offline. APK mở bảng chia sẻ Android. HTML cho lưu PNG và mở bảng chia sẻ nếu trình duyệt hỗ trợ.
 - Bản HTML lưu theo ứng dụng và vị trí tệp. Giữ bản cũ trước khi thay tệp. Thành tích mới cần dữ liệu số bước bắt đầu ghi từ bản 3.0.
 
@@ -50,6 +50,7 @@ Vuốt hoặc dùng phím mũi tên để lăn slime. Khi đứng tròn, slime l
 - Tiến trình lưu riêng theo thiết bị và ứng dụng nếu bộ nhớ cục bộ được bật.
 
 [Gửi góp ý hoặc báo lỗi](https://github.com/devkaito-se/nhat-slime-download/issues/new)
+
 
 
 
