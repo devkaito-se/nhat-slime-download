@@ -21,7 +21,9 @@
 
 Cả hai bản đều có âm thanh và hiệu ứng về đích. Âm thanh trên iPhone còn tùy ứng dụng mở HTML.
 
-## Nhật Tròn 7.0
+## Nhật Tròn 7.1
+
+- Thưởng lần đầu mỗi màn Hardcore 1.000 xu, Troll 2.000 xu, Ác mộng 5.000 xu, Huyền thoại 25.000 xu. Cộng 50 xu cho mỗi bước tối ưu vượt 10 và xu nhặt trong màn. Không thưởng lại các màn đã thắng.
 
 - Xen kẽ độ khó. Giữ các màn đã chơi và màn đang dở nếu mở lại từ dữ liệu cũ. Chọn Chia sẻ sau khi thắng để viết lời nhắn lên ảnh.
 
