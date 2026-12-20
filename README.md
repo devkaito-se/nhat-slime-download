@@ -21,9 +21,9 @@
 
 Cả hai bản đều có âm thanh và hiệu ứng về đích. Âm thanh trên iPhone còn tùy ứng dụng mở HTML.
 
-## Nhật Tròn 6.0
+## Nhật Tròn 6.1
 
-- 68/170 món trong shop dưới 500 xu. Nhặt 💡 để nhận một lượt gợi ý hoặc ⚡ để dùng miễn phí một năng lực đã chọn. Vẫn được cộng 1 xu. Mỗi màn có thưởng chỉ nhận một lần, dùng sau khi xác nhận. Lượt chưa dùng được lưu để dành cho màn thường khác.
+- Thêm 500 món giá từ 5.000 đến 250.000 xu. Bấm ✦ Đồ hiếm để chuyển nhanh trong từng mục. Giữ nguyên 170 món cũ, gồm 68 món dưới 500 xu. Nhặt 💡 để nhận một lượt gợi ý hoặc ⚡ để dùng miễn phí một năng lực đã chọn. Vẫn được cộng 1 xu. Mỗi màn có thưởng chỉ nhận một lần, dùng sau khi xác nhận. Lượt chưa dùng được lưu để dành cho màn thường khác.
 
 - **Shop → ✨ Hiệu ứng** để đổi khối, màu, mặt, phụ kiện, vệt đuôi, va chạm, về đích và tiếng. Có tùy chọn giảm hiệu ứng. Vuốt ngang qua 13 mục hoặc dùng mũi tên. Chọn món để xem trước rồi bấm Mua và dùng. Khối mặc định không hiện mặt.
 - **Chuỗi xu** tăng khi nhặt tiếp trong 1,9 giây. Số lần nhặt liên tiếp không nhân số tiền.
@@ -50,6 +50,7 @@ Vuốt hoặc dùng phím mũi tên để lăn slime. Khi đứng tròn, slime l
 - Tiến trình lưu riêng theo thiết bị và ứng dụng nếu bộ nhớ cục bộ được bật.
 
 [Gửi góp ý hoặc báo lỗi](https://github.com/devkaito-se/nhat-slime-download/issues/new)
+
 
 
 
