@@ -21,7 +21,9 @@
 
 Cả hai bản đều có âm thanh và hiệu ứng về đích. Âm thanh trên iPhone còn tùy ứng dụng mở HTML.
 
-## Nhật Tròn 7.1
+## Nhật Tròn 8.0
+
+- Mở 📋 ở trang chủ để xem 8 mục nhiệm vụ, chuỗi thắng, rương, heo đất và nhật ký. Tự điểm danh theo ngày trên thiết bị, chuỗi không giới hạn. Bỏ lỡ một ngày sẽ về ngày 1. Trong ngày quay lại, có thể chọn Nối lửa với 1.000 xu để khôi phục chuỗi và tính thêm hôm nay.
 
 - Thưởng lần đầu mỗi màn Hardcore 1.000 xu, Troll 2.000 xu, Ác mộng 5.000 xu, Huyền thoại 25.000 xu. Cộng 50 xu cho mỗi bước tối ưu vượt 10 và xu nhặt trong màn. Không thưởng lại các màn đã thắng.
 
