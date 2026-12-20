@@ -4,7 +4,7 @@
 
 # Nhật Tròn · Slime giải đố
 
-**500 màn + 25 mê cung Hardcore · Không cần tài khoản · Không quảng cáo**
+**1.000 màn + 25 mê cung Hardcore · Không cần tài khoản · Không quảng cáo**
 
 [![TẢI APK ANDROID](https://img.shields.io/badge/Android-TAI_APK-16754b?style=for-the-badge&logo=android&logoColor=white)](https://github.com/devkaito-se/nhat-slime-download/releases/latest/download/Nhat-Android.apk)
 [![TẢI HTML](https://img.shields.io/badge/PC_%26_Mobile-TAI_HTML-2455b8?style=for-the-badge)](https://github.com/devkaito-se/nhat-slime-download/releases/latest/download/Nhat-Offline.html)
@@ -21,11 +21,11 @@
 
 Cả hai bản đều có âm thanh và hiệu ứng về đích. Âm thanh trên iPhone còn tùy ứng dụng mở HTML.
 
-## Nhật Tròn 3.2
+## Nhật Tròn 4.0
 
-- **⚡ Năng lực** · Phá một khối màu với 180 xu hoặc dịch chuyển với 320 xu. Chọn ô rồi xác nhận. Chỉ áp dụng trong lượt hiện tại. Vẫn mở màn tiếp theo, không tính kỷ lục hay thưởng bước. Không dùng trong Hardcore.
+- **⚡ Năng lực** · Chọn tối đa 2 trong 10 món. Chốt bộ sau lần dùng đầu tiên. Mỗi món chỉ dùng một lần mỗi lượt, trừ xu sau khi xác nhận. IQ 3000 (80), Để lại di sản (120), Đánh rắm phản lực (150), Hút như đỉa (180), Đông lạnh (200), Nhão như bún (220), Hồn lìa khỏi xác (250), Đảo đời (300), Phá khối (350), Dịch chuyển (500). Chỉ áp dụng trong lượt hiện tại. Vẫn mở màn tiếp theo, không tính kỷ lục hay thưởng bước. Không dùng trong Hardcore.
 
-- **500 màn thường** giữ luật lăn và 200 màn đầu, thêm 300 mê cung mới. Kết quả hiện số bước còn lại trong đường đi sau hoàn tác và số bước tối ưu.
+- **1.000 màn thường** giữ luật lăn và 500 màn đầu, thêm 500 mê cung mới. Kết quả hiện số bước còn lại trong đường đi sau hoàn tác và số bước tối ưu.
 - **Thưởng theo kỷ lục từng màn**. Lần đầu thắng được 5 xu, dưới 120% số bước tối ưu được 15 xu, đúng tối ưu được 30 xu. Chỉ nhận mốc cao nhất và phần chênh khi cải thiện. Huy hiệu vàng vẫn dành cho lượt vét hết xu rồi về đích.
 - **🏆 Skin** có 7 bộ trang phục thành tích. Chạm bộ đã mở để mặc. 
 - **Hardcore** mở sau 30 màn. Mỗi chuỗi trộn 5 màn thường đã qua và 5 câu đố từ 25 bản đồ riêng. Mỗi màn cho dư 2 bước, không hoàn tác hay gợi ý. Hết bước phải chơi lại chuỗi. Rời chuỗi sẽ trở về tiến trình thường.
@@ -45,6 +45,7 @@ Vuốt hoặc dùng phím mũi tên để lăn slime. Khi đứng tròn, slime l
 - Tiến trình lưu riêng theo thiết bị và ứng dụng nếu bộ nhớ cục bộ được bật.
 
 [Gửi góp ý hoặc báo lỗi](https://github.com/devkaito-se/nhat-slime-download/issues/new)
+
 
 
 
